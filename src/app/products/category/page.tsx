@@ -10,7 +10,9 @@ export default function CategoriesPage() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const selectedCategory = searchParams.get("category") || "";
-
+  // const selectedCategory = searchParams.get("category") || "";
+  console.log(router);
+  
   // Fetch categories once
   useEffect(() => {
     fetch("https://fakestoreapi.com/products/categories")
